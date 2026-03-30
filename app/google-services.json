@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "329215757355",
+    "project_id": "servicehub-bcd40",
+    "storage_bucket": "servicehub-bcd40.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:329215757355:android:ab62d59b81ae3b450fee6e",
+        "android_client_info": {
+          "package_name": "com.example.servicehub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5oEuMv6jiiO9C3c9upMgoClrAyWs2RmU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ServiceHub</string>
+    <string name="title">ServiceHub</string>
+    <string name="subtitle">Book services easily</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="create_account">Create Account</string>
+</resources>
